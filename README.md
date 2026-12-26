@@ -1,6 +1,6 @@
-# Allschwil 4123
+# Basel 4000
 
-Die ganze Gemeinde Allschwil (BL) als begehbare 3D-Welt im Browser, Massstab 1:1.
+Basel, Allschwil und Binningen als begehbare 3D-Welt im Browser, Massstab 1:1.
 Privates Fanprojekt. Alle Personen und Handlungen sind erfunden.
 
 ## Daten
@@ -11,6 +11,7 @@ Privates Fanprojekt. Alle Personen und Handlungen sind erfunden.
 - Französisches Grenzgebiet: IGN BD ORTHO und Höhen (Licence Ouverte)
 - Fernsicht-Höhen: Terrain Tiles (AWS Open Data)
 - Figuren und Bewegungen: Microsoft Rocketbox (MIT)
+- Materialien: ambientCG (CC0), Himmel: Poly Haven (CC0)
 - 3D-Bibliothek: three.js (MIT)
 
 Fassaden, Innenräume, Fahrzeuge und Ton sind nachempfunden und werden im Code erzeugt.
