@@ -1,0 +1,21 @@
+# Allschwil 4123
+
+Die ganze Gemeinde Allschwil (BL) als begehbare 3D-Welt im Browser, Massstab 1:1.
+Privates Fanprojekt. Alle Personen und Handlungen sind erfunden.
+
+## Daten
+- Luftbild, Gelände, Oberflächenmodell, Gebäude: © swisstopo
+- Strassen-, Trottoir- und Gartenflächen: Amtliche Vermessung BL/BS via geodienste.ch
+- Baujahr, Stockwerke, Eingänge, Adressen: BFS, Eidg. Gebäude- und Wohnungsregister
+- Strassennetz, Läden, Tram, Mobiliar: © OpenStreetMap-Mitwirkende (ODbL)
+- Französisches Grenzgebiet: IGN BD ORTHO und Höhen (Licence Ouverte)
+- Fernsicht-Höhen: Terrain Tiles (AWS Open Data)
+- Figuren und Bewegungen: Microsoft Rocketbox (MIT)
+- 3D-Bibliothek: three.js (MIT)
+
+Fassaden, Innenräume, Fahrzeuge und Ton sind nachempfunden und werden im Code erzeugt.
+
+## Aufbau
+- `docs/` fertige Webseite (GitHub Pages)
+- `src/` Spielcode, `npm run build` erzeugt `docs/spiel.js`
+- `daten/` Python-Skripte, die die Karte aus den offenen Geodaten bauen
